@@ -8,9 +8,22 @@
 
 ## Hi, I’m Jay.
 
-I turn complex business processes into governed Microsoft 365 solutions, practical automation, and connected AI experiences. My work spans **21+ years of enterprise IT**, from systems and endpoint engineering to Power Platform delivery, SharePoint architecture, and production Copilot integration.
+**Business Automation & Enablement | Power Platform Solutions Architect | Applied AI | Enterprise Architecture**
+
+I partner with business leaders, frontline employees, IT and Security to uncover inefficiencies and deliver secure, scalable automation. My experience spans discovery, value assessment, architecture, hands-on development, testing, pilots, production rollout, adoption and continuous improvement. I use Microsoft Power Platform, Microsoft 365, Azure AI and scoped Dynamics 365 CRM workflows to turn manual processes into supportable operational improvements.
+
+**21+ years in enterprise IT.**
 
 **The Cyber Consultants** · Open to **Power Platform leadership**, **Microsoft 365**, and **Solutions Architecture** opportunities.
+
+### Explore business impact
+
+![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square) ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-0078D4?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&labelColor=333333) ![SharePoint](https://img.shields.io/badge/SharePoint-008272?style=flat-square) ![Azure AI](https://img.shields.io/badge/Azure%20AI-0078D4?style=flat-square)
+
+
+[Flagship production-impact case studies](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/automation-enablement/production-impact.md) · [79 project workstreams](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/case-studies/automation-enablement/project-directory.md) · [Dashboard and Power BI build guide](https://github.com/jclark1377/m365-ai-architecture-portfolio/tree/main/case-studies/automation-enablement#featured-dashboard-automation-business-impact)
+
+**🟢 Live — Production:** Specialist request queue (owner-confirmed), Copilot service-desk escalation (production ticket verified) and original engagement-letter app (enhancements tracked separately). These examples show the full delivery lifecycle; the dashboard uses explicitly synthetic data.
 
 ### Selected work
 
@@ -27,7 +40,7 @@ Architecture, provisioning, PowerShell, and reconciliation. A bounded **1,305-fi
 <td width="50%" valign="top">
 
 #### Power Platform ownership
-A reported **162-flow governance transformation** using centralized ownership, Solutions, and connection references, including recovery of flows belonging to departed owners.
+Reviewed an approximately **162-flow estate**; added and verified service-account edit access on 25 of 28 targeted flows. Two already had access and one remained under review.
 
 [Contribution & scope →](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/power-platform/platform-ownership.md)
 
@@ -45,7 +58,7 @@ Engagement-letter modernization, recognition, and tax intake. Explore control ex
 <td width="50%" valign="top">
 
 #### Copilot & enterprise knowledge
-Reported production help-desk integration, plus reference designs for grounded knowledge, evaluation, and governed MCP tools. Proposed designs are labeled separately.
+Verified production help-desk ticket integration, plus reference designs for grounded knowledge, evaluation, and governed MCP tools. Proposed designs are labeled separately.
 
 [AI & architecture →](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/copilot-ai/README.md)
 
