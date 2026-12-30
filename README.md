@@ -8,15 +8,26 @@
 
 ## Hi, I’m Jay.
 
-**Business Automation & Enablement | Power Platform Solutions Architect | Applied AI | Enterprise Architecture**
+I’m Jonathan Clark, a solutions architect based in Birmingham, Alabama. I work with the people who run a process to understand where work stalls, what can go wrong and how they’ll know a change helped.
 
-I partner with business leaders, frontline employees, IT and Security to uncover inefficiencies and deliver secure, scalable automation. My experience spans discovery, value assessment, architecture, hands-on development, testing, pilots, production rollout, adoption and continuous improvement. I use Microsoft Power Platform, Microsoft 365, Azure AI and scoped Dynamics 365 CRM workflows to turn manual processes into supportable operational improvements.
+My work spans Microsoft 365, Power Platform, applied AI and enterprise infrastructure. I’ve built business applications for tax and audit teams, coordinated a virtual desktop pilot for defense leadership and managed flight simulation labs.
 
-**21+ years in enterprise IT.**
+### Business stories
 
-**The Cyber Consultants** · Open to **Power Platform leadership**, **Microsoft 365**, and **Solutions Architecture** opportunities.
+| If you’re working on… | Start here |
+| --- | --- |
+| Business process improvement | [Giving tax requests a clear owner](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#tax-requests) · [Restoring four financial workflows](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#financial-operations) |
+| AI and service delivery | [Passing troubleshooting history from Copilot to a technician](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#service-desk) |
+| Governance and security | [Keeping flows supportable when owners leave](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#automation-continuity) · [Coordinating incident response](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#incident-response) |
+| Architecture and investment | [Using a virtual desktop pilot to inform a CIO decision](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#virtual-desktops) |
+| Migration and recovery | [Restoring document history for 1,085 items](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#document-recovery) |
+| Operations and change | [Keeping training running across 20 labs](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#training-labs) · [Planning IT transitions during acquisitions](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#acquisition-integration) |
 
-### Explore business impact
+[Read all nine stories](https://github.com/jclark1377/m365-ai-architecture-portfolio/blob/main/README.md#business-stories) · [Career history](CAREER.md) · [Portfolio website](https://jclark1377.github.io/)
+
+**The Cyber Consultants** · Open to roles in solutions architecture, automation leadership and Microsoft 365.
+
+### Technical portfolio
 
 ![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square) ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-0078D4?style=flat-square) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&labelColor=333333) ![SharePoint](https://img.shields.io/badge/SharePoint-008272?style=flat-square) ![Azure AI](https://img.shields.io/badge/Azure%20AI-0078D4?style=flat-square)
 
